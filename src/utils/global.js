@@ -1,6 +1,7 @@
 const Global =  {
     // url: "http://localhost:4000/api/"
-    url:"https://api-cuenta-corriente-virtualpos.vercel.app/api/"
+    url:"api-cuenta-corriente-virtual-git-3c61b7-lautarocloudys-projects.vercel.app/api/"
    }
    
+
    export default Global
